@@ -1,6 +1,5 @@
 # PessoasSolution
 
----
 TEXTO GERADO PELO DEEP SEEK HARNESS AO CONCLUIR A OPERAÇÃO
 ---
 
