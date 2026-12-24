@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\Pessoas.Web.props" />
+</Project>

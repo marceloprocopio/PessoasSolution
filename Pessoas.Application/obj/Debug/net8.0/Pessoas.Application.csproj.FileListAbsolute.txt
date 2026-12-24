@@ -1,0 +1,30 @@
+/home/deepseek_user/DeepSeekHarness/PessoasSolution/Pessoas.Application/bin/Debug/net8.0/Pessoas.Application.deps.json
+/home/deepseek_user/DeepSeekHarness/PessoasSolution/Pessoas.Application/bin/Debug/net8.0/Pessoas.Application.dll
+/home/deepseek_user/DeepSeekHarness/PessoasSolution/Pessoas.Application/bin/Debug/net8.0/Pessoas.Application.pdb
+/home/deepseek_user/DeepSeekHarness/PessoasSolution/Pessoas.Application/bin/Debug/net8.0/Pessoas.Domain.dll
+/home/deepseek_user/DeepSeekHarness/PessoasSolution/Pessoas.Application/bin/Debug/net8.0/Pessoas.Domain.pdb
+/home/deepseek_user/DeepSeekHarness/PessoasSolution/Pessoas.Application/obj/Debug/net8.0/Pessoas.Application.csproj.AssemblyReference.cache
+/home/deepseek_user/DeepSeekHarness/PessoasSolution/Pessoas.Application/obj/Debug/net8.0/Pessoas.Application.GeneratedMSBuildEditorConfig.editorconfig
+/home/deepseek_user/DeepSeekHarness/PessoasSolution/Pessoas.Application/obj/Debug/net8.0/Pessoas.Application.AssemblyInfoInputs.cache
+/home/deepseek_user/DeepSeekHarness/PessoasSolution/Pessoas.Application/obj/Debug/net8.0/Pessoas.Application.AssemblyInfo.cs
+/home/deepseek_user/DeepSeekHarness/PessoasSolution/Pessoas.Application/obj/Debug/net8.0/Pessoas.Application.csproj.CoreCompileInputs.cache
+/home/deepseek_user/DeepSeekHarness/PessoasSolution/Pessoas.Application/obj/Debug/net8.0/Pessoas..7F07067B.Up2Date
+/home/deepseek_user/DeepSeekHarness/PessoasSolution/Pessoas.Application/obj/Debug/net8.0/Pessoas.Application.dll
+/home/deepseek_user/DeepSeekHarness/PessoasSolution/Pessoas.Application/obj/Debug/net8.0/refint/Pessoas.Application.dll
+/home/deepseek_user/DeepSeekHarness/PessoasSolution/Pessoas.Application/obj/Debug/net8.0/Pessoas.Application.pdb
+/home/deepseek_user/DeepSeekHarness/PessoasSolution/Pessoas.Application/obj/Debug/net8.0/ref/Pessoas.Application.dll
+D:\MeusDocs\Projetos\Engenharia de Software\AI\DeepSeek\Resultados_Experimentos\PessoasSolution\Pessoas.Application\bin\Debug\net8.0\Pessoas.Application.deps.json
+D:\MeusDocs\Projetos\Engenharia de Software\AI\DeepSeek\Resultados_Experimentos\PessoasSolution\Pessoas.Application\bin\Debug\net8.0\Pessoas.Application.dll
+D:\MeusDocs\Projetos\Engenharia de Software\AI\DeepSeek\Resultados_Experimentos\PessoasSolution\Pessoas.Application\bin\Debug\net8.0\Pessoas.Application.pdb
+D:\MeusDocs\Projetos\Engenharia de Software\AI\DeepSeek\Resultados_Experimentos\PessoasSolution\Pessoas.Application\bin\Debug\net8.0\Pessoas.Domain.dll
+D:\MeusDocs\Projetos\Engenharia de Software\AI\DeepSeek\Resultados_Experimentos\PessoasSolution\Pessoas.Application\bin\Debug\net8.0\Pessoas.Domain.pdb
+D:\MeusDocs\Projetos\Engenharia de Software\AI\DeepSeek\Resultados_Experimentos\PessoasSolution\Pessoas.Application\obj\Debug\net8.0\Pessoas.Application.csproj.AssemblyReference.cache
+D:\MeusDocs\Projetos\Engenharia de Software\AI\DeepSeek\Resultados_Experimentos\PessoasSolution\Pessoas.Application\obj\Debug\net8.0\Pessoas.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\MeusDocs\Projetos\Engenharia de Software\AI\DeepSeek\Resultados_Experimentos\PessoasSolution\Pessoas.Application\obj\Debug\net8.0\Pessoas.Application.AssemblyInfoInputs.cache
+D:\MeusDocs\Projetos\Engenharia de Software\AI\DeepSeek\Resultados_Experimentos\PessoasSolution\Pessoas.Application\obj\Debug\net8.0\Pessoas.Application.AssemblyInfo.cs
+D:\MeusDocs\Projetos\Engenharia de Software\AI\DeepSeek\Resultados_Experimentos\PessoasSolution\Pessoas.Application\obj\Debug\net8.0\Pessoas.Application.csproj.CoreCompileInputs.cache
+D:\MeusDocs\Projetos\Engenharia de Software\AI\DeepSeek\Resultados_Experimentos\PessoasSolution\Pessoas.Application\obj\Debug\net8.0\Pessoas..7F07067B.Up2Date
+D:\MeusDocs\Projetos\Engenharia de Software\AI\DeepSeek\Resultados_Experimentos\PessoasSolution\Pessoas.Application\obj\Debug\net8.0\Pessoas.Application.dll
+D:\MeusDocs\Projetos\Engenharia de Software\AI\DeepSeek\Resultados_Experimentos\PessoasSolution\Pessoas.Application\obj\Debug\net8.0\refint\Pessoas.Application.dll
+D:\MeusDocs\Projetos\Engenharia de Software\AI\DeepSeek\Resultados_Experimentos\PessoasSolution\Pessoas.Application\obj\Debug\net8.0\Pessoas.Application.pdb
+D:\MeusDocs\Projetos\Engenharia de Software\AI\DeepSeek\Resultados_Experimentos\PessoasSolution\Pessoas.Application\obj\Debug\net8.0\ref\Pessoas.Application.dll

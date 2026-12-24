@@ -1,0 +1,25 @@
+@model Pessoas.Application.DTOs.PessoaDto
+
+@{
+    ViewData["Title"] = "Excluir Pessoa";
+}
+
+<h2>Excluir Pessoa</h2>
+<h3 class="text-danger">Tem certeza de que deseja excluir este registro?</h3>
+<hr />
+
+<div>
+    <dl class="row">
+        <dt class="col-sm-3">ID Pessoa</dt>
+        <dd class="col-sm-9">@Model.IdPessoa</dd>
+
+        <dt class="col-sm-3">Nome</dt>
+        <dd class="col-sm-9">@Model.Nome</dd>
+    </dl>
+
+    <form asp-action="Delete">
+        <input type="hidden" asp-for="IdPessoa" />
+        <button type="submit" class="btn btn-danger">Sim, Excluir</button>
+        <a asp-action="Index" class="btn btn-secondary">Cancelar</a>
+    </form>
+</div>

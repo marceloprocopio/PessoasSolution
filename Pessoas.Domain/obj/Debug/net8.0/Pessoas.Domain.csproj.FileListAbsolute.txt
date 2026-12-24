@@ -1,0 +1,22 @@
+/home/deepseek_user/DeepSeekHarness/PessoasSolution/Pessoas.Domain/bin/Debug/net8.0/Pessoas.Domain.deps.json
+/home/deepseek_user/DeepSeekHarness/PessoasSolution/Pessoas.Domain/bin/Debug/net8.0/Pessoas.Domain.dll
+/home/deepseek_user/DeepSeekHarness/PessoasSolution/Pessoas.Domain/bin/Debug/net8.0/Pessoas.Domain.pdb
+/home/deepseek_user/DeepSeekHarness/PessoasSolution/Pessoas.Domain/obj/Debug/net8.0/Pessoas.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/home/deepseek_user/DeepSeekHarness/PessoasSolution/Pessoas.Domain/obj/Debug/net8.0/Pessoas.Domain.AssemblyInfoInputs.cache
+/home/deepseek_user/DeepSeekHarness/PessoasSolution/Pessoas.Domain/obj/Debug/net8.0/Pessoas.Domain.AssemblyInfo.cs
+/home/deepseek_user/DeepSeekHarness/PessoasSolution/Pessoas.Domain/obj/Debug/net8.0/Pessoas.Domain.csproj.CoreCompileInputs.cache
+/home/deepseek_user/DeepSeekHarness/PessoasSolution/Pessoas.Domain/obj/Debug/net8.0/Pessoas.Domain.dll
+/home/deepseek_user/DeepSeekHarness/PessoasSolution/Pessoas.Domain/obj/Debug/net8.0/refint/Pessoas.Domain.dll
+/home/deepseek_user/DeepSeekHarness/PessoasSolution/Pessoas.Domain/obj/Debug/net8.0/Pessoas.Domain.pdb
+/home/deepseek_user/DeepSeekHarness/PessoasSolution/Pessoas.Domain/obj/Debug/net8.0/ref/Pessoas.Domain.dll
+D:\MeusDocs\Projetos\Engenharia de Software\AI\DeepSeek\Resultados_Experimentos\PessoasSolution\Pessoas.Domain\bin\Debug\net8.0\Pessoas.Domain.deps.json
+D:\MeusDocs\Projetos\Engenharia de Software\AI\DeepSeek\Resultados_Experimentos\PessoasSolution\Pessoas.Domain\bin\Debug\net8.0\Pessoas.Domain.dll
+D:\MeusDocs\Projetos\Engenharia de Software\AI\DeepSeek\Resultados_Experimentos\PessoasSolution\Pessoas.Domain\bin\Debug\net8.0\Pessoas.Domain.pdb
+D:\MeusDocs\Projetos\Engenharia de Software\AI\DeepSeek\Resultados_Experimentos\PessoasSolution\Pessoas.Domain\obj\Debug\net8.0\Pessoas.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\MeusDocs\Projetos\Engenharia de Software\AI\DeepSeek\Resultados_Experimentos\PessoasSolution\Pessoas.Domain\obj\Debug\net8.0\Pessoas.Domain.AssemblyInfoInputs.cache
+D:\MeusDocs\Projetos\Engenharia de Software\AI\DeepSeek\Resultados_Experimentos\PessoasSolution\Pessoas.Domain\obj\Debug\net8.0\Pessoas.Domain.AssemblyInfo.cs
+D:\MeusDocs\Projetos\Engenharia de Software\AI\DeepSeek\Resultados_Experimentos\PessoasSolution\Pessoas.Domain\obj\Debug\net8.0\Pessoas.Domain.csproj.CoreCompileInputs.cache
+D:\MeusDocs\Projetos\Engenharia de Software\AI\DeepSeek\Resultados_Experimentos\PessoasSolution\Pessoas.Domain\obj\Debug\net8.0\Pessoas.Domain.dll
+D:\MeusDocs\Projetos\Engenharia de Software\AI\DeepSeek\Resultados_Experimentos\PessoasSolution\Pessoas.Domain\obj\Debug\net8.0\refint\Pessoas.Domain.dll
+D:\MeusDocs\Projetos\Engenharia de Software\AI\DeepSeek\Resultados_Experimentos\PessoasSolution\Pessoas.Domain\obj\Debug\net8.0\Pessoas.Domain.pdb
+D:\MeusDocs\Projetos\Engenharia de Software\AI\DeepSeek\Resultados_Experimentos\PessoasSolution\Pessoas.Domain\obj\Debug\net8.0\ref\Pessoas.Domain.dll

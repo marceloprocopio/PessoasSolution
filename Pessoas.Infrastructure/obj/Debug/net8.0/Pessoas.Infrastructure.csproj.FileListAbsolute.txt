@@ -1,0 +1,30 @@
+/home/deepseek_user/DeepSeekHarness/PessoasSolution/Pessoas.Infrastructure/bin/Debug/net8.0/Pessoas.Infrastructure.deps.json
+/home/deepseek_user/DeepSeekHarness/PessoasSolution/Pessoas.Infrastructure/bin/Debug/net8.0/Pessoas.Infrastructure.dll
+/home/deepseek_user/DeepSeekHarness/PessoasSolution/Pessoas.Infrastructure/bin/Debug/net8.0/Pessoas.Infrastructure.pdb
+/home/deepseek_user/DeepSeekHarness/PessoasSolution/Pessoas.Infrastructure/bin/Debug/net8.0/Pessoas.Domain.dll
+/home/deepseek_user/DeepSeekHarness/PessoasSolution/Pessoas.Infrastructure/bin/Debug/net8.0/Pessoas.Domain.pdb
+/home/deepseek_user/DeepSeekHarness/PessoasSolution/Pessoas.Infrastructure/obj/Debug/net8.0/Pessoas.Infrastructure.csproj.AssemblyReference.cache
+/home/deepseek_user/DeepSeekHarness/PessoasSolution/Pessoas.Infrastructure/obj/Debug/net8.0/Pessoas.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/home/deepseek_user/DeepSeekHarness/PessoasSolution/Pessoas.Infrastructure/obj/Debug/net8.0/Pessoas.Infrastructure.AssemblyInfoInputs.cache
+/home/deepseek_user/DeepSeekHarness/PessoasSolution/Pessoas.Infrastructure/obj/Debug/net8.0/Pessoas.Infrastructure.AssemblyInfo.cs
+/home/deepseek_user/DeepSeekHarness/PessoasSolution/Pessoas.Infrastructure/obj/Debug/net8.0/Pessoas.Infrastructure.csproj.CoreCompileInputs.cache
+/home/deepseek_user/DeepSeekHarness/PessoasSolution/Pessoas.Infrastructure/obj/Debug/net8.0/Pessoas..946E1911.Up2Date
+/home/deepseek_user/DeepSeekHarness/PessoasSolution/Pessoas.Infrastructure/obj/Debug/net8.0/Pessoas.Infrastructure.dll
+/home/deepseek_user/DeepSeekHarness/PessoasSolution/Pessoas.Infrastructure/obj/Debug/net8.0/refint/Pessoas.Infrastructure.dll
+/home/deepseek_user/DeepSeekHarness/PessoasSolution/Pessoas.Infrastructure/obj/Debug/net8.0/Pessoas.Infrastructure.pdb
+/home/deepseek_user/DeepSeekHarness/PessoasSolution/Pessoas.Infrastructure/obj/Debug/net8.0/ref/Pessoas.Infrastructure.dll
+D:\MeusDocs\Projetos\Engenharia de Software\AI\DeepSeek\Resultados_Experimentos\PessoasSolution\Pessoas.Infrastructure\bin\Debug\net8.0\Pessoas.Infrastructure.deps.json
+D:\MeusDocs\Projetos\Engenharia de Software\AI\DeepSeek\Resultados_Experimentos\PessoasSolution\Pessoas.Infrastructure\bin\Debug\net8.0\Pessoas.Infrastructure.dll
+D:\MeusDocs\Projetos\Engenharia de Software\AI\DeepSeek\Resultados_Experimentos\PessoasSolution\Pessoas.Infrastructure\bin\Debug\net8.0\Pessoas.Infrastructure.pdb
+D:\MeusDocs\Projetos\Engenharia de Software\AI\DeepSeek\Resultados_Experimentos\PessoasSolution\Pessoas.Infrastructure\bin\Debug\net8.0\Pessoas.Domain.dll
+D:\MeusDocs\Projetos\Engenharia de Software\AI\DeepSeek\Resultados_Experimentos\PessoasSolution\Pessoas.Infrastructure\bin\Debug\net8.0\Pessoas.Domain.pdb
+D:\MeusDocs\Projetos\Engenharia de Software\AI\DeepSeek\Resultados_Experimentos\PessoasSolution\Pessoas.Infrastructure\obj\Debug\net8.0\Pessoas.Infrastructure.csproj.AssemblyReference.cache
+D:\MeusDocs\Projetos\Engenharia de Software\AI\DeepSeek\Resultados_Experimentos\PessoasSolution\Pessoas.Infrastructure\obj\Debug\net8.0\Pessoas.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\MeusDocs\Projetos\Engenharia de Software\AI\DeepSeek\Resultados_Experimentos\PessoasSolution\Pessoas.Infrastructure\obj\Debug\net8.0\Pessoas.Infrastructure.AssemblyInfoInputs.cache
+D:\MeusDocs\Projetos\Engenharia de Software\AI\DeepSeek\Resultados_Experimentos\PessoasSolution\Pessoas.Infrastructure\obj\Debug\net8.0\Pessoas.Infrastructure.AssemblyInfo.cs
+D:\MeusDocs\Projetos\Engenharia de Software\AI\DeepSeek\Resultados_Experimentos\PessoasSolution\Pessoas.Infrastructure\obj\Debug\net8.0\Pessoas.Infrastructure.csproj.CoreCompileInputs.cache
+D:\MeusDocs\Projetos\Engenharia de Software\AI\DeepSeek\Resultados_Experimentos\PessoasSolution\Pessoas.Infrastructure\obj\Debug\net8.0\Pessoas..946E1911.Up2Date
+D:\MeusDocs\Projetos\Engenharia de Software\AI\DeepSeek\Resultados_Experimentos\PessoasSolution\Pessoas.Infrastructure\obj\Debug\net8.0\Pessoas.Infrastructure.dll
+D:\MeusDocs\Projetos\Engenharia de Software\AI\DeepSeek\Resultados_Experimentos\PessoasSolution\Pessoas.Infrastructure\obj\Debug\net8.0\refint\Pessoas.Infrastructure.dll
+D:\MeusDocs\Projetos\Engenharia de Software\AI\DeepSeek\Resultados_Experimentos\PessoasSolution\Pessoas.Infrastructure\obj\Debug\net8.0\Pessoas.Infrastructure.pdb
+D:\MeusDocs\Projetos\Engenharia de Software\AI\DeepSeek\Resultados_Experimentos\PessoasSolution\Pessoas.Infrastructure\obj\Debug\net8.0\ref\Pessoas.Infrastructure.dll
